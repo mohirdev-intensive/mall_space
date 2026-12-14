@@ -1,38 +1,54 @@
-# PRD — Product Requirements Document
+# Mall Portal — dastlabki PRD
 
-> Faza 1 da birinchi versiya (nima va nega), Faza 3 da batafsil versiya.
-> Stakeholder hal qilishi kerak bo'lgan savollar → `OPEN_QUESTIONS.md`. Taxminlar **ASSUMPTION** deb belgilanadi.
-
-- **Versiya:** 0.1 · **Sana:** YYYY-MM-DD · **Holat:** draft
+0.1 · 2026-12-15 · 1-faza, muhokama uchun. [Manbalar va suhbat](brainstorm/01-birinchi-suhbat.md) · [Ochiq savollar](OPEN_QUESTIONS.md)
 
 ## 1. Muammo
-<Qanday muammo bor, kimda, hozir qanday hal qilinyapti.>
+Xaridor kerakli mahsulot turini bilishi mumkin, lekin uni qaysi do‘kon sotishini va qaysi qavatga borishni bilmaydi. Hozir bu muammo qanday hal qilinishi noma’lum.
 
 ## 2. Maqsad va muvaffaqiyat mezonlari
-<Loyiha nimaga erishishi kerak. Qanday o'lchaymiz (metrikalar).>
+Markazni tanishtirish, xaridorni do‘konga yo‘naltirish va aksiyalarni dolzarb saqlash. TZ bo‘yicha asosiy ma’lumot 2–3 bosishda ochilishi, xarita to‘g‘ri joyni ko‘rsatishi kerak. Qidiruvdan kartochkaga o‘tish, aloqa bosishlari, aksiya ko‘rishlari, to‘ldirilgan kartochkalar ulushi va xarita xatolarini o‘lchash. Real tashrif alohida sanaladi.
 
-## 3. Foydalanuvchilar (personas)
-| Rol | Kim | Asosiy ehtiyoj |
+## 3. Foydalanuvchilar
+| Rol | Ehtiyoj |
+|---|---|
+| Xaridor | Do‘kon, manzil, aloqa va chegirmalarni topish |
+| Ijarachi | O‘z do‘koni ma’lumotlarini yangilash |
+| Ma’muriyat va kontent menejeri | Huquqlar va nashrni nazorat qilish |
+| Marketing va tahlilchi | Qidiruv va aloqaga o‘tishlarni baholash |
+
+## 4. Ssenariylar
+- Xaridor sifatida «oyoq kiyim»ni tanlab, do‘konni xaritada ko‘raman va borishdan oldin telefon qilaman.
+- Ijarachi sifatida chegirma muddatini kiritaman. Admin tasdiqlagach, aksiya ko‘rinadi va muddati tugagach faol ro‘yxatdan chiqadi.
+- Tahlilchi sifatida qaysi qidiruvlardan keyin do‘kon kartochkasi ochilganini ko‘raman.
+
+## 5. Dastlabki TZ §3 bo‘yicha MVP
+| ID | Talab | Muhimlik |
 |---|---|---|
+| F1 | Bosh sahifada banner, ish vaqti, manzil, aloqa, qidiruv va aksiyalar | Must |
+| F2 | Nomi, kategoriya, qavat va kalit so‘z bo‘yicha qidiruv, xaritaga o‘tish | Must |
+| F3 | Qavat tanlash, kattalashtirish, do‘konni rang bilan ajratish, telefonda bosish | Must |
+| F4 | Tahrirlanadigan kartochka, foto, assortiment, ish vaqti, telefon, Telegram va joylashuv | Must |
+| F5 | Aksiya shartlari, do‘kon, banner, muddat va avtomatik yakunlash | Must |
+| F6 | Sayt bilan bir xil ma’lumotli bot, til, qidiruv, xarita havolasi, aksiyalar va aloqa | Must |
+| F7 | Admin panel, qavatlar, do‘konlar, kontent, rollar, moderatsiya va o‘zgarishlar tarixi | Must |
+| F8 | Tashrif, qidiruv, kartochka va aloqa bo‘yicha kunlik, haftalik, oylik hisobotlar | Must |
 
-## 4. Asosiy foydalanish ssenariylari (user stories)
-- Men <rol> sifatida <nima qilmoqchiman>, chunki <nega>.
+TZ I §4–5 bo‘yicha ijarachi faqat o‘z do‘konini o‘zgartiradi. Tasdiqlanmagan kontent chiqmaydi. Kabinetning birinchi versiyadagi chegarasi 7-savolda.
 
-## 5. Funksional talablar
-| ID | Talab | Muhimlik (Must/Should/Could) |
-|---|---|---|
-| F1 | | Must |
+## 6. Sifat va qabul
+Minimalistik premium ko‘rinish, haqiqiy foto, qisqa video taklifi. 360 px dan boshlab telefon, planshet va kompyuter, klaviatura va ekran o‘quvchi. UZ/RU interfeys, o‘zbekcha lotin va kirill qidiruvi. Mobil Lighthouse ≥80 kelishilgan sharoitda, oylik mavjudlik ≥99,5% maqsadi. Rollar, admin 2FA, audit, ma’lumotlarni himoyalash, kunlik zaxira va tiklash sinovi. CSV/Excel import, qo‘llanma, 2 soatlik trening va kamida 30 kunlik xato tuzatish kafolati so‘ralgan.
 
-## 6. Nofunksional talablar
-<Tezlik, foydalanuvchilar soni, xavfsizlik, til(lar), mobil, SEO, accessibility.>
+## 7. MVPdan tashqari
+TZ I §9 bo‘yicha QR nuqtasidan yo‘l chizish va to‘liq mahsulot katalogi keyingi bosqichda. Buyurtma, bron, to‘lov, yetkazish va sodiqlik dasturi undan keyin.
 
-## 7. Doiradan tashqari (Out of scope)
-<Bu versiyada nima QILINMAYDI.>
+## 8. Sahifalar
+Bosh sahifa, katalog, qavat xaritasi, do‘kon kartochkasi, aksiyalar, markaz haqida va aloqa, admin panel va hisobotlar. Bot alohida kanal.
 
-## 8. Ekranlar / sahifalar ro'yxati
-<Asosiy sahifalar va ulardagi elementlar.>
-
-## 9. Texnik yo'nalish (Faza 3 da to'ldiriladi)
-Batafsil: `ARCHITECTURE.md`, `decisions.md`.
+## 9. Texnik yo‘nalish
+3-fazada belgilanadi.
 
 ## 10. Xavf va taxminlar
+- **ASSUMPTION** — 2-xabardagi «to‘lov moslashgan» qurilmalarga moslashishni anglatadi. TZ I §9 to‘lovni keyinga qo‘yadi.
+- **ASSUMPTION** — kategoriya ro‘yxatni ochadi, do‘kon tanlansa tegishli qavatdagi zona ajraladi. Barcha mos zonalarni birga ko‘rsatish aniqlashtiriladi.
+- **ASSUMPTION** — bot dastlab mobil sayt xaritasini ochadi. Mini App muddati tasdiqlanmagan.
+- Haqiqiy reja va reyestr berilmagan. Demo nomlari va joylashuvlari uydirma bo‘ladi. Noto‘g‘ri reja xaridorni adashtirishi mumkin.

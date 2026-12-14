@@ -6,4 +6,19 @@
 
 | # | Savol | Kim hal qiladi | Hozircha nima taxmin qilindi | Nega muhim | Holat | Javob |
 |---|---|---|---|---|---|---|
-| 1 | | buyurtmachi / dasturchi | | | ochiq | |
+| 1 | Nechta qavat va do‘kon bor? Pilot hajmi qanday? | Buyurtmachi | 1 qavat, 10–15 do‘kon faqat taklif | Ko‘lam | ochiq | |
+| 2 | DWG/PDF rejalar va joy raqamlari bilan do‘konlar ro‘yxatini kim, qachon beradi? | Buyurtmachi | Demo uchun uydirma ma’lumot | Xarita aniqligi | ochiq | |
+| 3 | Domen, logo, brendbuk, real foto tayyormi? Dron videosi ishga tushishda shartmi, kim beradi? | Buyurtmachi | Video muddati noma’lum | Kontent | ochiq | |
+| 4 | Ikki tildagi ma’lumotni kim yangilaydi, kim qancha vaqtda tasdiqlaydi? | Buyurtmachi | Admin tasdig‘i talab qilingan | Eskirish xavfi | ochiq | |
+| 5 | Byudjet chegarasi va ishga tushirish sanasi qanday? | Buyurtmachi | TZ jadvali taxminiy | Reja | ochiq | |
+| 6 | Kelajakda onlayn sotuvchi kim bo‘ladi? | Buyurtmachi | Savdo MVPdan tashqarida | Javobgarlik | ochiq | |
+| 7 | MVPda ijarachi bot yoki kabinetda nimalarni tahrirlaydi? Xaridor narx, mahsulot va mavjudlikni ko‘radimi? | Buyurtmachi | To‘liq katalog keyin, alohida maydonlar ochiq | TZ I §4–5,9 | ochiq | |
+| 8 | Bot xaritani avval mobil saytda ochsa yetarlimi? Do‘kon kontakti kanal, bot yoki shaxsiy chatmi? | Buyurtmachi | Mobil sayt varianti | TZ I §4,9 | ochiq | |
+| 9 | Kategoriya barcha mos joylarni yoritadimi yoki ro‘yxatni ochadimi? Tanlangan do‘kon uchun nuqta yoki zona kerakmi? | Buyurtmachi | Ro‘yxat → tanlov → ajratilgan zona | TZ I §2–3 | ochiq | |
+| 10 | «To‘lov moslashgan» deganda qurilmalarga moslashuv nazarda tutilganmi? | Buyurtmachi | Ha, to‘lov keyin | 2-xabar, TZ I §9 | ochiq | |
+| 11 | Markazning umumiy aksiyasi do‘konsiz chiqadimi? Tugagan aksiya yashiriladimi yoki arxivlanadimi? | Buyurtmachi | Faol ro‘yxatdan chiqadi | 2-xabar va TZ §3 | ochiq | |
+| 12 | Qaysi KPI va sinov shartlari qabul uchun asos? QR statistikasi qachondan, hisobotni kim yuboradi? | Buyurtmachi | Maqsad qiymatlari kelishilmagan | TZ I §8–10, RU §8 | ochiq | |
+| 13 | Maxfiylik, rozilik, saqlash muddati va huquqiy tekshiruvni kim tasdiqlaydi? | Buyurtmachi | Muddat belgilanmagan | TZ I §7 | ochiq | |
+| 14 | Birinchi foydalanuvchi kim va qayerda qiynaladi? | Dasturchi | Xaridor misoli | Ustuvorlik | ochiq | |
+| 15 | Birinchi demoda qaysi amallarni ko‘rsatamiz? | Dasturchi | Ko‘lam tanlanmagan | Demo | ochiq | |
+| 16 | Sinovda qaysi natijani muvaffaqiyat deb olamiz? | Dasturchi | Mezon tanlanmagan | Tekshiruv | ochiq | |

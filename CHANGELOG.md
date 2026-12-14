@@ -2,6 +2,12 @@
 
 Notable changes to this project. Newest first. Format: [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), versions: [SemVer](https://semver.org/).
 
+## 2026-12-15 — Mall Portal discovery checkpoint (0.0.0)
+
+### Added
+- Initial PRD and brainstorm notes based on three transcripts and the bilingual brief.
+- Thirteen stakeholder questions and three developer questions to clarify scope.
+
 <!--
 Every release (end of a stage) gets one entry. The version in parentheses equals the VERSION file.
 

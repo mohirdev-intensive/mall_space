@@ -1,9 +1,11 @@
 ## Now
-Phase 0: the template is forked, nothing started yet. Next step: choose a project in projects/ and start Phase 1 (brainstorm) with the AI.
+Phase 1 — Mall Portal brainstorm. Three transcripts and both TZ versions reviewed, first PRD drafted.
+Next, answer questions 14–16 in docs/OPEN_QUESTIONS.md about the main visitor, demo scope and success criteria.
 
 ## Open
-- [ ] Choose a project (projects/SUGGESTED_PROJECTS.md)
-- [ ] Phase 1: brainstorm with AI (guide/01-brainstorm.md)
+- [ ] Discuss developer questions 14–16 in docs/OPEN_QUESTIONS.md
+- [ ] Review stakeholder questions 1–13 and validate the PRD assumptions
+- [ ] Review the first PRD together before research
 
 ## Phases
 - [ ] 1. Brainstorm: docs/brainstorm/, docs/OPEN_QUESTIONS.md, docs/PRD.md v1
@@ -15,3 +17,4 @@ Phase 0: the template is forked, nothing started yet. Next step: choose a projec
 
 ## Done
 - [x] Fork the template (0.0.0)
+- [x] Select Mall Portal and review initial inputs (0.0.0)
