@@ -4,6 +4,8 @@
 > har biri shu yerga yoziladi, kim hal qilishi kerakligi bilan — **buyurtmachi** (stakeholder) yoki **dasturchi** (siz).
 > Qaror qabul qilingach: holat `hal qilindi`, javob yoziladi va qaror `decisions.md` ga ko'chiriladi.
 
+**F1 · Bosh sahifa.** 14–16-savollarni hozir shu modul uchun ko‘rib chiqamiz. 15-savolga qidiruv natijasi va aksiyalarni katalog hamda aksiyalar modullari tayyor bo‘lguncha qanday ko‘rsatishni ham kiriting. Qolgan savollar tegishli modullar uchun saqlanadi.
+
 | # | Savol | Kim hal qiladi | Hozircha nima taxmin qilindi | Nega muhim | Holat | Javob |
 |---|---|---|---|---|---|---|
 | 1 | Nechta qavat va do‘kon bor? Pilot hajmi qanday? | Buyurtmachi | 1 qavat, 10–15 do‘kon faqat taklif | Ko‘lam | ochiq | |

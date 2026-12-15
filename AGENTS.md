@@ -51,6 +51,11 @@ application code.
 
 ## 2. The workflow: six phases
 
+For Mall Portal, run phases 1–6 for each TZ §3 module in PRD order F1–F8.
+Start with the homepage. After Reflect, start Brainstorm for the next module.
+Scope phase outputs to the active module and preserve completed modules in
+the shared documents. Track the active module and phase in TODOS.md.
+
 The project moves through these phases **in order**. Do not jump ahead. If the
 developer asks for code during Phase 1, 2 or 3, remind them kindly which phase we
 are in and what document is still missing. They may override you (record it).

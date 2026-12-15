@@ -7,6 +7,10 @@ Notable changes to this project. Newest first. Format: [Keep a Changelog](https:
 ### Added
 - Initial PRD and brainstorm notes based on three transcripts and the bilingual brief.
 - Thirteen stakeholder questions and three developer questions to clarify scope.
+- Homepage brainstorm notes and 30 mall website references with dated activity sources.
+
+### Changed
+- Run all six phases for each of the eight modules in TZ order, starting with the homepage.
 
 <!--
 Every release (end of a stage) gets one entry. The version in parentheses equals the VERSION file.

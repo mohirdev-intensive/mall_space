@@ -29,3 +29,19 @@
 - **Muqobil:** Onlayn to‘lovni MVPga qo‘shish uchun buyurtmachi tasdig‘i kerak.
 - **Tekshiruv savoli:** Nega 10–15 do‘konni markazdagi haqiqiy son deb olmaymiz?
 - **Holat:** needs review
+
+## 2026-12-15 — Modul va faza
+- **Faza / stage:** F1, 1-faza
+- **Qaror / vaziyat:** Har bir modul uchun 6 fazani ketma-ket o‘tamiz.
+- **Nega:** Bosh sahifani ertaroq sinab, natijani katalogda hisobga olamiz.
+- **Muqobil:** Barcha modullarni birga rejalash bog‘liqliklarni oldindan ko‘rsatadi, lekin birinchi demo kechikadi.
+- **Tekshiruv savoli:** Katalog tayyor bo‘lmasa, bosh sahifadagi qidiruvni qanday sinaymiz?
+- **Holat:** needs review
+
+## 2026-12-15 — Saytlar faolligini tekshirish
+- **Faza / stage:** F1, 1-faza
+- **Qaror / vaziyat:** Rasmiy domenlarda “events December 2026” va mahalliy tildagi mavsumiy so‘zlarni qidirdim.
+- **Nega:** Sanali e’lon markaz yaqinda qanday ishlaganini ko‘rsatadi.
+- **Muqobil:** Uzluksiz ishlashni baholash uchun vaqt davomida monitoring kerak.
+- **Tekshiruv savoli:** Yangi e’lon sayt har doim ishlashini isbotlaydimi?
+- **Holat:** needs review

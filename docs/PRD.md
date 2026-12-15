@@ -2,6 +2,11 @@
 
 0.1 · 2026-12-15 · 1-faza, muhokama uchun. [Manbalar va suhbat](brainstorm/01-birinchi-suhbat.md) · [Ochiq savollar](OPEN_QUESTIONS.md)
 
+## Joriy modul — F1. Bosh sahifa
+Har bir modul §5 dagi tartibda 6 fazadan o‘tadi. [F1 muhokamasi](brainstorm/02-bosh-sahifa.md).
+
+TZ I §3 bo‘yicha bosh sahifada banner, ish vaqti, manzil, aloqa, do‘kon qidiruvi va aksiyalar bo‘ladi. Asosiy ma’lumot 2–3 bosishda ochilishi kerak. Qaysi amallarni sinashimiz va F2 hamda F5 tayyor bo‘lguncha qidiruv va aksiyalar qanday ishlashi ochiq.
+
 ## 1. Muammo
 Xaridor kerakli mahsulot turini bilishi mumkin, lekin uni qaysi do‘kon sotishini va qaysi qavatga borishni bilmaydi. Hozir bu muammo qanday hal qilinishi noma’lum.
 
