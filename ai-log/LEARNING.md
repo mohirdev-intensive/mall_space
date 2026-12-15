@@ -45,3 +45,19 @@
 - **Muqobil:** Uzluksiz ishlashni baholash uchun vaqt davomida monitoring kerak.
 - **Tekshiruv savoli:** Yangi e’lon sayt har doim ishlashini isbotlaydimi?
 - **Holat:** needs review
+
+## 2026-12-15 — Rang nisbati va kontrast
+- **Faza / stage:** F1, 1-faza
+- **Qaror / vaziyat:** Oq va och kulrang fonda asosiy tugma uchun #00665B taklif qilindi.
+- **Nega:** Oq yozuv bilan kontrast 6,88:1. 60/30/10 ranglarning taxminiy maydonini bildiradi.
+- **Muqobil:** Ochroq yashil fonda to‘q yozuvni ham tekshirish mumkin.
+- **Tekshiruv savoli:** 60/30/10 nisbatining o‘zi matn o‘qilishini kafolatlaydimi?
+- **Holat:** needs review
+
+## 2026-12-16 — Mustaqil HTML prototip
+- **Faza / stage:** F1, 1-faza
+- **Qaror / vaziyat:** CSS, JavaScript, SVG ikonlar va suratlar bitta HTML faylga joylandi.
+- **Nega:** Faylni alohida ochib, qidiruv va navigatsiyani internetsiz sinash mumkin.
+- **Muqobil:** Alohida fayllarni yangilash va keshlash osonroq. Build fazasida ko‘rib chiqamiz.
+- **Tekshiruv savoli:** Rasmlarni HTML ichiga joylash fayl hajmiga qanday ta’sir qiladi?
+- **Holat:** needs review
