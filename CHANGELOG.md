@@ -2,6 +2,11 @@
 
 Notable changes to this project. Newest first. Format: [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), versions: [SemVer](https://semver.org/).
 
+## 2026-12-16 — Homepage visual prototype (0.0.0)
+
+### Added
+- Standalone Uzbek homepage prototype with generated campaign images, local search, offers and an illustrative floor plan.
+
 ## 2026-12-15 — Mall Portal discovery checkpoint (0.0.0)
 
 ### Added

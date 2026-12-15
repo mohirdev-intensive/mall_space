@@ -7,6 +7,8 @@ Har bir modul §5 dagi tartibda 6 fazadan o‘tadi. [F1 muhokamasi](brainstorm/0
 
 TZ I §3 bo‘yicha bosh sahifada banner, ish vaqti, manzil, aloqa, do‘kon qidiruvi va aksiyalar bo‘ladi. Asosiy ma’lumot 2–3 bosishda ochilishi kerak. Qaysi amallarni sinashimiz va F2 hamda F5 tayyor bo‘lguncha qidiruv va aksiyalar qanday ishlashi ochiq.
 
+**ASSUMPTION** — [F1 prototipi](../projects/mall-portal/prototype/index.html) uchun Sadaf Mall nomi, ish vaqti, aloqa, manzil, sxema, do‘konlar va aksiyalar uydirma. Suratlar generatsiya qilingan. Faqat o‘zbekcha demo, brend va shriftlar tasdiqlanmagan.
+
 ## 1. Muammo
 Xaridor kerakli mahsulot turini bilishi mumkin, lekin uni qaysi do‘kon sotishini va qaysi qavatga borishni bilmaydi. Hozir bu muammo qanday hal qilinishi noma’lum.
 
