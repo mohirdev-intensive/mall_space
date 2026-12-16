@@ -2,6 +2,26 @@
 
 Notable changes to this project. Newest first. Format: [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), versions: [SemVer](https://semver.org/).
 
+## 2026-12-16 — Selected homepage design 04E (0.0.0)
+
+### Changed
+- The developer selected [04E](https://www.figma.com/design/mtJ8NJ3rU7hYbh0G2YMdzF?node-id=19-2) for desktop and mobile after comparing photo treatments. The HTML prototype remains unchanged.
+
+## 2026-12-16 — Muted color photography (0.0.0)
+
+### Added
+- [Concept 04C](https://www.figma.com/design/mtJ8NJ3rU7hYbh0G2YMdzF?node-id=12-2) pairs the monochrome layout with muted color photos on desktop and mobile.
+
+## 2026-12-16 — Monochrome homepage study (0.0.0)
+
+### Added
+- [Concept 04 in white, gray and black](https://www.figma.com/design/mtJ8NJ3rU7hYbh0G2YMdzF?node-id=8-2) for desktop and mobile.
+
+## 2026-12-16 — Homepage design alternatives (0.0.0)
+
+### Added
+- Six [Figma concepts](https://www.figma.com/design/mtJ8NJ3rU7hYbh0G2YMdzF?node-id=2-2) with desktop and mobile layouts and a [comparison image](docs/brainstorm/f1-concepts.jpg).
+
 ## 2026-12-16 — Homepage visual prototype (0.0.0)
 
 ### Added

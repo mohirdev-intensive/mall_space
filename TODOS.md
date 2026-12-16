@@ -1,10 +1,10 @@
 ## Now
-F1 Homepage — Phase 1 of 6, Brainstorm. Offline visual prototype in projects/mall-portal/prototype/index.html.
-Next, verify Figma file access, review the mobile and desktop demo and define the 2–3 click tests.
+F1 Homepage — Phase 1 of 6, Brainstorm. The developer selected [04E](https://www.figma.com/design/mtJ8NJ3rU7hYbh0G2YMdzF?node-id=19-2) for desktop and mobile.
+Preserve this design. Await the developer’s list of defects and functional changes before continuing.
 Repeat all six phases per module in PRD order F1–F8.
 
 ## Open
-- [ ] Choose the F1 accent and specify which actions must take 2–3 clicks
+- [ ] Specify which actions must take 2–3 clicks
 - [ ] Answer questions 14–16 for F1, including search and promotions before F2 and F5
 - [ ] Clarify homepage assets and acceptance conditions with the stakeholder (questions 3 and 12)
 - [ ] Review the F1 scope in docs/PRD.md before research
@@ -18,6 +18,8 @@ Repeat all six phases per module in PRD order F1–F8.
 - [ ] F1 · 6. Reflect: PORTFOLIO.md, ai-log/PROGRESS.md
 
 ## Done
+- [x] Save 04E as the selected homepage design in Figma version history (0.0.0)
+- [x] Import six desktop and mobile concept pairs into Figma (0.0.0)
 - [x] Fork the template (0.0.0)
 - [x] Select Mall Portal and review initial inputs (0.0.0)
 - [x] Review the initial PRD and open questions with the developer (0.0.0)

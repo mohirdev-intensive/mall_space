@@ -5,6 +5,8 @@
 ## Joriy modul — F1. Bosh sahifa
 Har bir modul §5 dagi tartibda 6 fazadan o‘tadi. [F1 muhokamasi](brainstorm/02-bosh-sahifa.md).
 
+**2026-12-16 · Dasturchi tanlovi** — [04E](https://www.figma.com/design/mtJ8NJ3rU7hYbh0G2YMdzF?node-id=19-2) · [Desktop va mobil ko‘rinish](brainstorm/f1-04-bright.jpg). Keyingi tuzatishlarda shu dizayn saqlanadi. Avvalgi HTML prototipi alohida namuna bo‘lib qoladi.
+
 TZ I §3 bo‘yicha bosh sahifada banner, ish vaqti, manzil, aloqa, do‘kon qidiruvi va aksiyalar bo‘ladi. Asosiy ma’lumot 2–3 bosishda ochilishi kerak. Qaysi amallarni sinashimiz va F2 hamda F5 tayyor bo‘lguncha qidiruv va aksiyalar qanday ishlashi ochiq.
 
 **ASSUMPTION** — [F1 prototipi](../projects/mall-portal/prototype/index.html) uchun Sadaf Mall nomi, ish vaqti, aloqa, manzil, sxema, do‘konlar va aksiyalar uydirma. Suratlar generatsiya qilingan. Faqat o‘zbekcha demo, brend va shriftlar tasdiqlanmagan.
