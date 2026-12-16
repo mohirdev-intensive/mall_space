@@ -61,3 +61,51 @@
 - **Muqobil:** Alohida fayllarni yangilash va keshlash osonroq. Build fazasida ko‘rib chiqamiz.
 - **Tekshiruv savoli:** Rasmlarni HTML ichiga joylash fayl hajmiga qanday ta’sir qiladi?
 - **Holat:** needs review
+
+## 2026-12-16 — Bosh sahifadagi vizual ustuvorlik
+- **Faza / stage:** F1, 1-faza
+- **Qaror / vaziyat:** Oltita variantda birinchi ko‘rinadigan amalni o‘zgartirdik.
+- **Nega:** Qidiruvni tepaga chiqarish do‘kon izlayotgan xaridorga, chegirmani yirik ko‘rsatish takliflarni ko‘rayotgan xaridorga yordam berishi mumkin.
+- **Muqobil:** Bir xil maketda faqat rangni o‘zgartirish rang tanlashga yordam beradi.
+- **Tekshiruv savoli:** Do‘kon topish osonligini solishtirish uchun ikkala maketda qaysi vazifani berasiz?
+- **Holat:** needs review
+
+## 2026-12-16 — Rang sinovi
+- **Faza / stage:** F1, 1-faza
+- **Qaror / vaziyat:** 04 kompozitsiyasi va shriftlarini saqlab, suratlarni ham oq-qora qildim.
+- **Nega:** To‘liq monoxrom ko‘rinishda tugmaning ajralib turishini baholash mumkin.
+- **Muqobil:** Suratlarni rangli qoldirish.
+- **Tekshiruv savoli:** Rangli aksentsiz asosiy tugma qanday ajralib turibdi?
+- **Holat:** needs review
+
+## 2026-12-16 — Rang to‘yinganligi
+- **Faza / stage:** F1, 1-faza
+- **Qaror / vaziyat:** Ko‘k va qizil tuslarni nonushta suratidagi iliq ranglarga qaraganda ko‘proq pasaytirdim.
+- **Nega:** Aksiya kartalari asosiy bannerdan ko‘proq e’tibor tortmasligi uchun.
+- **Muqobil:** Barcha suratga bir xil filtr qo‘llash.
+- **Tekshiruv savoli:** Qaysi surat birinchi bo‘lib e’tiboringizni tortdi?
+- **Holat:** needs review
+
+## 2026-12-16 — Yorqinlik va to‘yinganlik
+- **Faza / stage:** F1, 1-faza
+- **Qaror / vaziyat:** 04D da yorqinlik taxminan 8% oshdi.
+- **Nega:** Sokin ranglarni saqlab suratni ochish uchun.
+- **Muqobil:** To‘yinganlikni oshirish ranglarni kuchaytiradi.
+- **Tekshiruv savoli:** Qaysi sozlama rangni kuchaytiradi?
+- **Holat:** needs review
+
+## 2026-12-16 — Suratlarni solishtirish
+- **Faza / stage:** F1, 1-faza
+- **Qaror / vaziyat:** 04D va 04E da bir xil joylardagi piksel yorqinligini solishtirdim.
+- **Nega:** Oq fon o‘zgarmagani uchun suratdagi farqni alohida tekshirish oson.
+- **Muqobil:** Butun sahifa bo‘yicha o‘rtacha qiymat olish.
+- **Tekshiruv savoli:** Nega ikkala nusxada bir xil joyni o‘lchaymiz?
+- **Holat:** needs review
+
+## 2026-12-16 — Dizayn versiyasini saqlash
+- **Faza / stage:** F1, 1-faza
+- **Qaror / vaziyat:** 04E Figma tarixida, rasmlar va qarorlar Git’da saqlanadi.
+- **Nega:** Figma tahrirlanadigan maketni saqlaydi, Git orqali tanlovni loyiha hujjatlari bilan solishtirish mumkin.
+- **Muqobil:** Faqat joriy maket havolasini saqlash keyingi tahrirlardan so‘ng taqqoslashni qiyinlashtiradi.
+- **Tekshiruv savoli:** Qatlamlarni tiklash uchun qaysi tarixdan foydalanasiz?
+- **Holat:** needs review
