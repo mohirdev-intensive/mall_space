@@ -4,6 +4,16 @@ Every decision someone could question later: a library, database, architecture,
 hosting, data format, or an approach tried and rejected. Newest first.
 Never edit an old entry: add a new one that supersedes it and say so.
 
+## 2026-12-17 — Use fictional Sadaf Mall assets for the portfolio demo
+Why: The developer confirmed the homepage proposal and will generate assets because the assignment contains no real property media or plans. Four levels preserve the selected design. The 30 sample units and coordinates are creative assumptions for consistent photos and maps.
+Rejected: Reusing the earlier single-floor prototype would place cinema and dining on the wrong floors. Raster plans alone lack selectable units.
+Revisit when: The developer supplies revised plans or verified client data becomes available.
+
+## 2026-12-17 — Continue homepage work in local Andoza Canvas
+Why: The developer requested Andoza. Project mall-portal revision 1 preserves 04E as two image references from the saved desktop and mobile JPG.
+Rejected: Rebuilding editable layers now could change the selected design before review.
+Revisit when: A section needs editing or an editable source is available.
+
 ## 2026-12-16 — Preserve 04E for future homepage fixes
 Why: The developer selected 04E after comparing the desktop and mobile studies. Figma version 2433528114530192063 records the selection and supersedes the earlier open design trials.
 Rejected: Further redesign or implementation before the developer specifies the defects and functional changes.

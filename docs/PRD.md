@@ -11,6 +11,10 @@ TZ I §3 bo‘yicha bosh sahifada banner, ish vaqti, manzil, aloqa, do‘kon qid
 
 **ASSUMPTION** — [F1 prototipi](../projects/mall-portal/prototype/index.html) uchun Sadaf Mall nomi, ish vaqti, aloqa, manzil, sxema, do‘konlar va aksiyalar uydirma. Suratlar generatsiya qilingan. Faqat o‘zbekcha demo, brend va shriftlar tasdiqlanmagan.
 
+**2026-12-17 · Dasturchi tasdiqlagan demo tartibi** — aloqa bilan header, markaz banneri, kategoriyalar, xaritaga kirish, aksiyalar, ovqatlanish, markaz haqida va kontaktlar. Dasturchi [AI yo‘riqnomasi](brainstorm/04-sadaf-mall-ai-prompts.md) asosida materiallarni yaratib beradi. Keyin ularni Andoza Canvas’ga joylaymiz.
+
+**ASSUMPTION** — 4 qavat, 30 joy va koordinatalar demo taklifi. Real binoning fotosi va chizmasi berilmagan. AI materiallari faqat demo uchun. Haqiqiy obyekt uchun 1–3-savollar ochiq.
+
 ## 1. Muammo
 Xaridor kerakli mahsulot turini bilishi mumkin, lekin uni qaysi do‘kon sotishini va qaysi qavatga borishni bilmaydi. Hozir bu muammo qanday hal qilinishi noma’lum.
 

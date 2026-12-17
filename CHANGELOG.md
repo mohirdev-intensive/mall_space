@@ -2,6 +2,15 @@
 
 Notable changes to this project. Newest first. Format: [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), versions: [SemVer](https://semver.org/).
 
+## 2026-12-17 — Sadaf Mall demo assets and homepage plan (0.0.0)
+
+### Added
+- [AI generation guide](docs/brainstorm/04-sadaf-mall-ai-prompts.md) with 103 prompts and a four-floor demo layout for 30 tenants.
+- Desktop and mobile 04E image references in the local Andoza Canvas project `mall-portal`.
+
+### Changed
+- Recorded the approved homepage structure and the first three images needed for review.
+
 ## 2026-12-16 — Selected homepage design 04E (0.0.0)
 
 ### Changed

@@ -61,3 +61,7 @@ Dasturchi 04 ni ma’qul ko‘rdi. [Figma](https://www.figma.com/design/mtJ8NJ3r
 ### Keyingi muhokama uchun taklif (tasdiqlanmagan)
 
 04E uslubini saqlab, markazni birinchi ekranda tanishtirish. Taklif etilgan tartib — aloqa bilan header, markaz surati yoki videosi tushirilgan banner, do‘kon kategoriyalari, xaritaga kirish, aksiyalar, ovqatlanish, markaz haqida ma’lumot va kontaktlar (telefon, Telegram, manzil). Mobil qidiruv va menyuni ham ko‘rib chiqamiz. Dizayn o‘zgarmadi.
+
+## 2026-12-17 — Taklif demo uchun qabul qilindi
+
+Dasturchi yuqoridagi tartibni ma’qulladi. Avval [suratlar va chizmalar](04-sadaf-mall-ai-prompts.md) asosida materiallarni o‘zi yaratadi. Keyin 04E ga joylashtiramiz. Dastlabki uch kadr H01, H02, H05. Canvas o‘zgarmadi.

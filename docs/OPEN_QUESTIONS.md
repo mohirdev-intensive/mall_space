@@ -6,6 +6,8 @@
 
 **F1 · Bosh sahifa.** 14–16-savollarni hozir shu modul uchun ko‘rib chiqamiz. 15-savolga qidiruv natijasi va aksiyalarni katalog hamda aksiyalar modullari tayyor bo‘lguncha qanday ko‘rsatishni ham kiriting. Qolgan savollar tegishli modullar uchun saqlanadi.
 
+**2026-12-17 · Demo bo‘yicha hal qilindi.** Dasturchi 1–3-savollarga tegishli materiallarni demo uchun AI bilan yaratadi. Haqiqiy obyekt bo‘yicha savollar saqlanadi. **Dasturchi uchun ochiq** — birinchi namunalar kelganda 4 qavatli 30 joyli taklifni saqlaymizmi? Hozircha [yo‘riqnomadagi](brainstorm/04-sadaf-mall-ai-prompts.md) reja ishlatiladi.
+
 | # | Savol | Kim hal qiladi | Hozircha nima taxmin qilindi | Nega muhim | Holat | Javob |
 |---|---|---|---|---|---|---|
 | 1 | Nechta qavat va do‘kon bor? Pilot hajmi qanday? | Buyurtmachi | 1 qavat, 10–15 do‘kon faqat taklif | Ko‘lam | ochiq | |

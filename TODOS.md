@@ -1,6 +1,6 @@
 ## Now
 F1 Homepage — Phase 1 of 6, Brainstorm. The developer selected [04E](https://www.figma.com/design/mtJ8NJ3rU7hYbh0G2YMdzF?node-id=19-2) for desktop and mobile.
-Paused after the [04E review](docs/brainstorm/02-bosh-sahifa.md). Next, discuss the proposed homepage structure and mobile navigation before editing 04E.
+The demo homepage structure is approved. Next, review the developer’s [H01, H02 and H05](docs/brainstorm/04-sadaf-mall-ai-prompts.md) against the 04E references in `andoza-canvas open mall-portal`.
 Repeat all six phases per module in PRD order F1–F8.
 
 ## Open
@@ -18,6 +18,7 @@ Repeat all six phases per module in PRD order F1–F8.
 - [ ] F1 · 6. Reflect: PORTFOLIO.md, ai-log/PROGRESS.md
 
 ## Done
+- [x] Prepare the Sadaf Mall asset guide and record the approved homepage structure (0.0.0)
 - [x] Save 04E as the selected homepage design in Figma version history (0.0.0)
 - [x] Import six desktop and mobile concept pairs into Figma (0.0.0)
 - [x] Fork the template (0.0.0)
