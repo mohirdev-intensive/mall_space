@@ -1,6 +1,6 @@
 ## Now
 F1 Homepage — Phase 1 of 6, Brainstorm. The developer selected [04E](https://www.figma.com/design/mtJ8NJ3rU7hYbh0G2YMdzF?node-id=19-2) for desktop and mobile.
-Preserve this design. Await the developer’s list of defects and functional changes before continuing.
+Preserve 04E. Next, collect the developer’s defects and functional changes, then review F1 demo criteria (questions 14–16).
 Repeat all six phases per module in PRD order F1–F8.
 
 ## Open
