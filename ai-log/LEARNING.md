@@ -109,3 +109,11 @@
 - **Muqobil:** Faqat joriy maket havolasini saqlash keyingi tahrirlardan so‘ng taqqoslashni qiyinlashtiradi.
 - **Tekshiruv savoli:** Qatlamlarni tiklash uchun qaysi tarixdan foydalanasiz?
 - **Holat:** needs review
+
+## 2026-12-17 — Maket va qabul sinovi
+- **Faza / stage:** F1, 1
+- **Qaror / vaziyat:** Mobil lupa ko‘rinadi, qidiruv natijasi sinovga qoladi.
+- **Nega:** Tasvir bosgandan keyin nima ochilishini ko‘rsatmaydi.
+- **Muqobil:** Interaktiv prototipda qadamlarni sanash, ishlaydigan saytda natijani tekshirish.
+- **Tekshiruv savoli:** Lupa borligi qidiruvning qaysi qismini tasdiqlaydi?
+- **Holat:** needs review

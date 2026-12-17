@@ -37,3 +37,27 @@ Dasturchi 04 ni ma’qul ko‘rdi. [Figma](https://www.figma.com/design/mtJ8NJ3r
 ## 2026-12-16 — Dasturchi 04E ni tanladi
 
 [04E](https://www.figma.com/design/mtJ8NJ3rU7hYbh0G2YMdzF?node-id=19-2) Figma tarixida 2433528114530192063 versiyasi sifatida saqlandi. [04D](f1-04-light.jpg) va [04E](f1-04-bright.jpg) ko‘rinishlari taqqoslash uchun saqlangan. Dizayn tanlovi yakunlandi. Kamchiliklar va funksionallik bo‘yicha aniq vazifalarni dasturchi keyin beradi.
+
+## 2026-12-17 — 04E bosh sahifa tekshiruvi
+
+[04E saqlangan tasvir](f1-04-bright.jpg) bilan [TZ](../../projects/mall-portal/inputs/tz/TZ_UZ_RU.md) I va II §3 solishtirildi. Figma so‘rov limiti tufayli jonli fayldagi keyingi o‘zgarishlar tekshirilmadi. I §3 da aloqa ham bor. Maket o‘zgartirilmadi.
+
+| F1 talabi | Desktop | Mobil |
+|---|---|---|
+| Banner | Sadaf Café, 3-qavat, 12:00 gacha −20% | Xuddi shu taklif va menyu tugmasi |
+| Ish vaqti | Yuqorida va pastda 10:00–22:00 | Ikkala joyda ham bor |
+| Manzil | Pastda Toshkent, Sadaf ko‘chasi, 12 | Pastda to‘liq manzil bor |
+| Aloqa | Pastda info@sadaf.example, demo | Xuddi shu demo email |
+| Do‘kon qidiruvi | Do‘kon yoki brend qidirish maydoni | Lupa bor, ochilgan holati ko‘rsatilmagan |
+| Aksiyalar | 3 ta taklif, do‘kon, qavat, chegirma va «Barchasi» | Shu ma’lumotlar ro‘yxatda |
+
+### Mijoz so‘zlari va sayt bo‘yicha talablar
+
+- [1-xabar](../../projects/mall-portal/inputs/transcripts/01-ovozli-xabar.md) — markazni tanishtirish zaif. Birinchi ikki blok ovqatlanish haqida. Desktop menyusida «Do‘konlar» va «Xarita» bor. Mobil menyu yopiq. Kiyim, poyabzal, kosmetika bo‘yicha qidirish va tanlangan do‘konni qavatda ajratish F2–F3 da tekshiriladi.
+- [2-xabar](../../projects/mall-portal/inputs/transcripts/02-ovozli-xabar.md) — real markaz fotosi va dron videosi ko‘rinmaydi. TZ I §2 da bor, bosh sahifaga joylash majburiyligi belgilanmagan (#3). Yangiliklar ko‘rinmaydi, F1 majburiy ro‘yxatida yo‘q. Do‘kon telefoni va Telegram F4 ga, aksiya shartlari va muddati F5 ga tegishli.
+- [3-xabar](../../projects/mall-portal/inputs/transcripts/03-ovozli-xabar.md) — sodda ranglar va bo‘sh joy minimalist ko‘rinishga mos. Premium taassurot subyektiv.
+- TZ I §6, §8 — desktopda UZ/RU, mobilda UZ ko‘rinadi. Prototipda 2–3 bosish (#14–16), til almashishi, lotin/kirill qidiruvi va natijalarni tekshirish kerak. Ishlaydigan saytda 360 px, planshet, brauzerlar, klaviatura, ekran o‘quvchi, tezlik va analitika alohida sinaladi.
+
+### Keyingi muhokama uchun taklif (tasdiqlanmagan)
+
+04E uslubini saqlab, markazni birinchi ekranda tanishtirish. Taklif etilgan tartib — aloqa bilan header, markaz surati yoki videosi tushirilgan banner, do‘kon kategoriyalari, xaritaga kirish, aksiyalar, ovqatlanish, markaz haqida ma’lumot va kontaktlar (telefon, Telegram, manzil). Mobil qidiruv va menyuni ham ko‘rib chiqamiz. Dizayn o‘zgarmadi.
