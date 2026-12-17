@@ -117,3 +117,19 @@
 - **Muqobil:** Interaktiv prototipda qadamlarni sanash, ishlaydigan saytda natijani tekshirish.
 - **Tekshiruv savoli:** Lupa borligi qidiruvning qaysi qismini tasdiqlaydi?
 - **Holat:** needs review
+
+## 2026-12-17 — Canvas qatlamlari
+- **Faza / stage:** F1, 1
+- **Qaror / vaziyat:** 04E desktop va mobil frame’lari bittadan rasm qatlamiga ega.
+- **Nega:** Asl maketning ko‘rinishi saqlanadi.
+- **Muqobil:** Matn va tugmalarni mustaqil o‘zgartirish uchun alohida qatlamlar kerak.
+- **Tekshiruv savoli:** Nega JPG ichidagi sarlavhani matn sifatida tanlab bo‘lmaydi?
+- **Holat:** needs review
+
+## 2026-12-17 — Do‘kon va xarita zonasi
+- **Faza / stage:** 1
+- **Qaror / vaziyat:** Demo xaritasida u104 joy, s104 esa Qadam do‘koni. Koordinatalar SVG va CSV uchun umumiy.
+- **Nega:** Ijarachi almashganda xona chegarasi saqlanadi. SVG poligonini alohida tanlash mumkin.
+- **Muqobil:** PNG vizual tekshirishga qulay, lekin alohida do‘kon chegaralarini bermaydi.
+- **Tekshiruv savoli:** Qadam boshqa joyga ko‘chsa qaysi ID saqlanadi?
+- **Holat:** needs review

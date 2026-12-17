@@ -33,5 +33,9 @@
 | 2026-12-17 | Codex / GPT-6 | 1 | 0.42 | unknown | unknown | 15:17–15:42 jurnal oralig‘i, tanaffus bilan. 04E havolasi. |
 | 2026-12-17 | Codex / GPT-6 | 1 | 0.12 | unknown | unknown | 15:42–15:49 jurnal oralig‘i, 04E tekshiruvi |
 | 2026-12-17 | Codex / GPT-6 | 1 | 0.25 | unknown | unknown | 15:49–16:04 jurnal oralig‘i, tanaffus bilan. Saqlash. |
+| 2026-12-17 | Codex / GPT-6 | 1 | 0.40 | unknown | unknown | 16:04–16:28 jurnal oralig‘i, tanaffus bilan. Andoza Canvas. |
+| 2026-12-17 | Codex / GPT-6 | 1 | 0.05 | unknown | unknown | 16:28–16:31 jurnal oralig‘i, mall-portal yaratildi. |
+| 2026-12-17 | Codex / GPT-6 | 1 | 5.17 | unknown | unknown | 16:31–21:41 jurnal oralig‘i, uzoq tanaffus bilan. Faol ish vaqti noma’lum. |
+| 2026-12-17 | Codex / GPT-6 | 1 | 2.10 | unknown | unknown | 21:41–23:47 jurnal oralig‘i, tanaffus bilan. Saqlash. |
 
-**Jami:** 6.36 soat · avvalgi hisobda 4029474 token, yangi sarf unknown · narx unknown
+**Jami:** 14.08 soat · avvalgi hisobda 4029474 token, yangi sarf unknown · narx unknown
