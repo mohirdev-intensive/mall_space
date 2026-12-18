@@ -133,3 +133,43 @@
 - **Muqobil:** PNG vizual tekshirishga qulay, lekin alohida do‘kon chegaralarini bermaydi.
 - **Tekshiruv savoli:** Qadam boshqa joyga ko‘chsa qaysi ID saqlanadi?
 - **Holat:** needs review
+
+## 2026-12-18 — Ustuvorlik va demo ko‘lami
+- **Faza / stage:** F1, 1
+- **Qaror / vaziyat:** Do‘kon topish birinchi o‘rinda. Demo ko‘lami alohida kelishiladi.
+- **Nega:** Xaridor uchun eng muhim amalni avval sinash mumkin.
+- **Muqobil:** Besh amalni birgalikda sinash uchun har biri ishlashi kerak.
+- **Tekshiruv savoli:** Do‘konni topganini qanday bilamiz?
+- **Holat:** needs review
+
+## 2026-12-18 — Interaktiv demo
+- **Faza / stage:** F1, 1
+- **Qaror / vaziyat:** Avvalgi ustuvorlik yangilandi. Aksiyalar va top mahsulotlar asosiy, qidiruv yordamchi vosita.
+- **Nega:** Namunaviy ma’lumot bilan haqiqiy katalog tayyor bo‘lguncha do‘konni topish jarayonini sinaymiz.
+- **Muqobil:** Statik maketda faqat ko‘rinishni baholash mumkin.
+- **Tekshiruv savoli:** Aksiyadan do‘konni topishgacha qaysi qadamlarni sinaymiz?
+- **Holat:** needs review
+
+## 2026-12-18 — Sinov mezonini tekshirish
+- **Faza / stage:** F1, 1
+- **Qaror / vaziyat:** 04E tasvirida top mahsulotlar ko‘rinishini tekshirdik.
+- **Nega:** Rasmda ko‘rinadigan narsalarni hozir baholaymiz. Bosishlar soni interaktiv demoda tekshiriladi.
+- **Muqobil:** Maketdagi tugmaga qarab yo‘l uzunligini faqat taxmin qilish mumkin.
+- **Tekshiruv savoli:** Aksiyadan do‘konga o‘tishni tekshirish uchun nima kerak?
+- **Holat:** needs review
+
+## 2026-12-18 — Birinchi ekranda mahsulotlar
+- **Faza / stage:** F1, 1
+- **Qaror / vaziyat:** Banner ixcham, telefonda ikki, desktopda uch mahsulot ko‘rsatilgan.
+- **Nega:** Telefon kartalarida narxni o‘qishga joy qoladi.
+- **Muqobil:** Uchta karta bir qatorda telefonda torayadi.
+- **Tekshiruv savoli:** 390 px kenglikda ikki karta tanlash nimaga yordam beradi?
+- **Holat:** needs review
+
+## 2026-12-19 — Birinchi taassurot
+- **Faza / stage:** F1, 1
+- **Qaror / vaziyat:** Bannerda fasad va aksiya birga ko‘rinadi.
+- **Nega:** Fasad joyni tanishtiradi, matn esa taklifni bildiradi.
+- **Muqobil:** Kafe surati ovqatlanish bo‘limiga mos.
+- **Tekshiruv savoli:** Logoni yopib ko‘rsak ham sayt nimaga tegishli ekanini bilamizmi?
+- **Holat:** needs review
