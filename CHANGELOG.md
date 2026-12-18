@@ -2,6 +2,12 @@
 
 Notable changes to this project. Newest first. Format: [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), versions: [SemVer](https://semver.org/).
 
+## 2026-12-19 — Homepage design drafts (0.0.0)
+
+### Added
+- [Facade](docs/brainstorm/H01-facade-wide.png) and updated [desktop](docs/brainstorm/f1-mall-1280.jpg) and [mobile](docs/brainstorm/f1-mall-390.jpg) mockups with a mall-wide offer.
+- Static [desktop](docs/brainstorm/f1-04e-1280.jpg) and [mobile](docs/brainstorm/f1-04e-390.jpg) drafts for the approved nine-section layout.
+
 ## 2026-12-17 — Sadaf Mall demo assets and homepage plan (0.0.0)
 
 ### Added
