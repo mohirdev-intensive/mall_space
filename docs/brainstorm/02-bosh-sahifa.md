@@ -65,3 +65,22 @@ Dasturchi 04 ni ma’qul ko‘rdi. [Figma](https://www.figma.com/design/mtJ8NJ3r
 ## 2026-12-17 — Taklif demo uchun qabul qilindi
 
 Dasturchi yuqoridagi tartibni ma’qulladi. Avval [suratlar va chizmalar](04-sadaf-mall-ai-prompts.md) asosida materiallarni o‘zi yaratadi. Keyin 04E ga joylashtiramiz. Dastlabki uch kadr H01, H02, H05. Canvas o‘zgarmadi.
+
+## 2026-12-18 — 14-savol
+Xaridorning asosiy vazifasi — kerakli do‘konni va uning joylashuvini oson topish. Mahsulot bo‘yicha do‘kon topish, aksiyalarni ko‘rish, markaz haqida ma’lumot olish (ish vaqti, manzil) va bino ichida yo‘l topish ham kerak. Birinchi demo ko‘lami va sinov mezonlari hali ochiq.
+
+## 2026-12-18 — 14-savolga tuzatish va 15-savol javobi
+Bosh sahifaning asosiy vazifasi — xaridorga aksiyalar va top mahsulotlarni ko‘rsatish. Do‘konni oson topishga yo‘naltiruvchi vosita, mahsulot bo‘yicha do‘kon izlash, ish vaqti, manzil va bino ichida yo‘l topish saqlanadi.
+
+B varianti — namunaviy ma’lumotlar bilan interaktiv demo. Aksiyalar va top mahsulotlar ko‘rsatiladi. Do‘kon qidiruvi, kategoriya filtri, do‘kon kartochkasini ochish va do‘konni xaritada ko‘rish ishlaydi. Keyingi savol — sinov mezonlari.
+
+## 2026-12-18 — 16-savol va 04E tekshiruvi
+Dasturchi [PRD](../PRD.md) dagi olti demo mezonini tasdiqladi. Saqlangan 04E tasvirida ikkala ekranda ham nonushta aksiyasi bor, top mahsulotlar ko‘rinmaydi. Taklif — ixcham aksiya banneri va darhol uning ostida top mahsulotlar. Fasadni «Markaz haqida» bo‘limiga ko‘chirish hali kelishilmagan. Bosishlar sonini interaktiv demoda tekshiramiz.
+
+## 2026-12-18 — To‘qqiz bo‘lim tasdiqlandi
+[Desktop](f1-04e-1280.jpg) va [telefon](f1-04e-390.jpg) eskizlari Andoza Canvas’dagi mall-portal loyihasiga qo‘shildi (2-versiya). Aksiya banneri H01/H02 o‘rnini egallaydi. Bino surati «Markaz haqida» bo‘limiga o‘tdi. Hozirgi atrium vaqtinchalik. H01/H02 birinchi ekran uchun talab qilinmaydi. Top mahsulotlar 561 va 521 px dan boshlanadi. Bosishlar va qulaylik hali sinalmadi.
+
+## 2026-12-19 — Fasad va aksiya
+Nonushta banneri saytni kafega o‘xshatgan. 3-versiyada [demo fasad](H01-facade-wide.png) va qishki aksiya birga ko‘rsatiladi. [Desktop](f1-mall-1280.jpg) va [mobil](f1-mall-390.jpg) uchun bitta keng surat ishlatildi. Mobil kadrda ham kirish eshigi ko‘rinadi.
+
+Dasturchi 3-versiyadagi ikkala maketni tasdiqladi. F1 Brainstorm yakunlandi. Interaktiv sinovlar va yakuniy suratlar hali oldinda.

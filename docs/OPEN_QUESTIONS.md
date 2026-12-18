@@ -4,7 +4,7 @@
 > har biri shu yerga yoziladi, kim hal qilishi kerakligi bilan — **buyurtmachi** (stakeholder) yoki **dasturchi** (siz).
 > Qaror qabul qilingach: holat `hal qilindi`, javob yoziladi va qaror `decisions.md` ga ko'chiriladi.
 
-**F1 · Bosh sahifa.** 14–16-savollarni hozir shu modul uchun ko‘rib chiqamiz. 15-savolga qidiruv natijasi va aksiyalarni katalog hamda aksiyalar modullari tayyor bo‘lguncha qanday ko‘rsatishni ham kiriting. Qolgan savollar tegishli modullar uchun saqlanadi.
+**F1 · Bosh sahifa.** 14–16-savollar demo uchun hal qilindi. Buyurtmachining #3 va #12 javoblari hali ochiq.
 
 **2026-12-17 · Demo bo‘yicha hal qilindi.** Dasturchi 1–3-savollarga tegishli materiallarni demo uchun AI bilan yaratadi. Haqiqiy obyekt bo‘yicha savollar saqlanadi. **Dasturchi uchun ochiq** — birinchi namunalar kelganda 4 qavatli 30 joyli taklifni saqlaymizmi? Hozircha [yo‘riqnomadagi](brainstorm/04-sadaf-mall-ai-prompts.md) reja ishlatiladi.
 
@@ -23,6 +23,6 @@
 | 11 | Markazning umumiy aksiyasi do‘konsiz chiqadimi? Tugagan aksiya yashiriladimi yoki arxivlanadimi? | Buyurtmachi | Faol ro‘yxatdan chiqadi | 2-xabar va TZ §3 | ochiq | |
 | 12 | Qaysi KPI va sinov shartlari qabul uchun asos? QR statistikasi qachondan, hisobotni kim yuboradi? | Buyurtmachi | Maqsad qiymatlari kelishilmagan | TZ I §8–10, RU §8 | ochiq | |
 | 13 | Maxfiylik, rozilik, saqlash muddati va huquqiy tekshiruvni kim tasdiqlaydi? | Buyurtmachi | Muddat belgilanmagan | TZ I §7 | ochiq | |
-| 14 | Birinchi foydalanuvchi kim va qayerda qiynaladi? | Dasturchi | Xaridor misoli | Ustuvorlik | ochiq | |
-| 15 | Birinchi demoda qaysi amallarni ko‘rsatamiz? | Dasturchi | Ko‘lam tanlanmagan | Demo | ochiq | |
-| 16 | Sinovda qaysi natijani muvaffaqiyat deb olamiz? | Dasturchi | Mezon tanlanmagan | Tekshiruv | ochiq | |
+| 14 | Birinchi foydalanuvchi kim va unga nima muhim? | Dasturchi | — | Ustuvorlik | hal qilindi | 2026-12-18. Bosh sahifaning asosiy vazifasi — xaridorga aksiyalar va top mahsulotlarni ko‘rsatish. Do‘konni oson topishga yo‘naltiruvchi vosita, mahsulot bo‘yicha do‘kon izlash, ish vaqti, manzil va bino ichida yo‘l topish saqlanadi. |
+| 15 | Birinchi demoda qaysi amallarni ko‘rsatamiz? | Dasturchi | — | Demo | hal qilindi | 2026-12-18. B varianti — namunaviy ma’lumotlar bilan interaktiv demo. Aksiyalar va top mahsulotlar ko‘rsatiladi. Do‘kon qidiruvi, kategoriya filtri, do‘kon kartochkasini ochish va do‘konni xaritada ko‘rish ishlaydi. |
+| 16 | Sinovda qaysi natijani muvaffaqiyat deb olamiz? | Dasturchi | — | Tekshiruv | hal qilindi | 2026-12-18. [PRD](PRD.md) dagi olti mezon tasdiqlandi. Aksiyadan do‘konga 1–2, bosh sahifadan do‘konni topishga 2–3 bosish. |

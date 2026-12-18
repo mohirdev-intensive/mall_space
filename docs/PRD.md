@@ -1,17 +1,32 @@
 # Mall Portal — dastlabki PRD
 
-0.1 · 2026-12-15 · 1-faza, muhokama uchun. [Manbalar va suhbat](brainstorm/01-birinchi-suhbat.md) · [Ochiq savollar](OPEN_QUESTIONS.md)
+0.2 · 2026-12-19 · F1 dastlabki talablari. [Manbalar va suhbat](brainstorm/01-birinchi-suhbat.md) · [Ochiq savollar](OPEN_QUESTIONS.md)
 
 ## Joriy modul — F1. Bosh sahifa
 Har bir modul §5 dagi tartibda 6 fazadan o‘tadi. [F1 muhokamasi](brainstorm/02-bosh-sahifa.md).
 
-**2026-12-16 · Dasturchi tanlovi** — [04E](https://www.figma.com/design/mtJ8NJ3rU7hYbh0G2YMdzF?node-id=19-2) · [Desktop va mobil ko‘rinish](brainstorm/f1-04-bright.jpg). Keyingi tuzatishlarda shu dizayn saqlanadi. Avvalgi HTML prototipi alohida namuna bo‘lib qoladi.
+**2026-12-16 · Dasturchi tanlovi** — [04E](https://www.figma.com/design/mtJ8NJ3rU7hYbh0G2YMdzF?node-id=19-2) · [Desktop va mobil ko‘rinish](brainstorm/f1-04-bright.jpg). 04E — uslub namunasi. 2026-12-19 kuni dasturchi Andoza Canvas 3-versiyasidagi fasadli desktop va mobil maketlarni tasdiqladi. Avvalgi HTML prototipi alohida namuna bo‘lib qoladi.
 
-TZ I §3 bo‘yicha bosh sahifada banner, ish vaqti, manzil, aloqa, do‘kon qidiruvi va aksiyalar bo‘ladi. Asosiy ma’lumot 2–3 bosishda ochilishi kerak. Qaysi amallarni sinashimiz va F2 hamda F5 tayyor bo‘lguncha qidiruv va aksiyalar qanday ishlashi ochiq.
+**2026-12-18 · Dasturchi yangilagan ustuvorlik** — Bosh sahifaning asosiy vazifasi — xaridorga aksiyalar va top mahsulotlarni ko‘rsatish. Do‘konni oson topishga yo‘naltiruvchi vosita, mahsulot bo‘yicha do‘kon izlash, ish vaqti, manzil va bino ichida yo‘l topish saqlanadi.
+
+**Birinchi demo** — B varianti — namunaviy ma’lumotlar bilan interaktiv demo. Aksiyalar va top mahsulotlar ko‘rsatiladi. Do‘kon qidiruvi, kategoriya filtri, do‘kon kartochkasini ochish va do‘konni xaritada ko‘rish ishlaydi.
+
+TZ I §3 bo‘yicha bosh sahifada banner, ish vaqti, manzil, aloqa, do‘kon qidiruvi va aksiyalar bo‘ladi.
+
+**F1 demo sinov mezonlari · 2026-12-18, dasturchi tasdiqladi (#16)**
+
+1. Sahifa ochilishi bilan aksiyalar va top mahsulotlar ko‘rinadi.
+2. Mahsulot bosilganda narxi, tavsifi va sotuvchi do‘kon ko‘rinadi.
+3. Aksiyadan tegishli do‘konga 1–2 bosishda o‘tiladi.
+4. Bosh sahifadan kerakli do‘kon 2–3 bosishda topiladi.
+5. Do‘kon joylashuvini xaritada ko‘rish mumkin.
+6. Bu amallar telefon va kompyuterda birdek qulay bajariladi.
+
+Mezonlar namunaviy ma’lumotli demo uchun. Buyurtmachining qabul shartlari (#12) alohida ochiq.
 
 **ASSUMPTION** — [F1 prototipi](../projects/mall-portal/prototype/index.html) uchun Sadaf Mall nomi, ish vaqti, aloqa, manzil, sxema, do‘konlar va aksiyalar uydirma. Suratlar generatsiya qilingan. Faqat o‘zbekcha demo, brend va shriftlar tasdiqlanmagan.
 
-**2026-12-17 · Dasturchi tasdiqlagan demo tartibi** — aloqa bilan header, markaz banneri, kategoriyalar, xaritaga kirish, aksiyalar, ovqatlanish, markaz haqida va kontaktlar. Dasturchi [AI yo‘riqnomasi](brainstorm/04-sadaf-mall-ai-prompts.md) asosida materiallarni yaratib beradi. Keyin ularni Andoza Canvas’ga joylaymiz.
+**2026-12-18 · Tasdiqlangan tartib** — header, aksiya banneri, top mahsulotlar, kategoriyalar, aksiyalar, xarita, ovqatlanish, markaz haqida va kontaktlar. 2026-12-19 — aksiya bannerida savdo markazi fasadi ko‘rinadi. Kafe rasmi ovqatlanish bo‘limida. [Desktop](brainstorm/f1-mall-1280.jpg) · [Mobil](brainstorm/f1-mall-390.jpg). **ASSUMPTION** — narxlar, mahsulot tanlovi va suratlar demo uchun vaqtinchalik. Dasturchi [AI yo‘riqnomasi](brainstorm/04-sadaf-mall-ai-prompts.md) asosida materiallarni yaratib beradi. Keyin ularni Andoza Canvas’ga joylaymiz.
 
 **ASSUMPTION** — 4 qavat, 30 joy va koordinatalar demo taklifi. Real binoning fotosi va chizmasi berilmagan. AI materiallari faqat demo uchun. Haqiqiy obyekt uchun 1–3-savollar ochiq.
 
@@ -37,7 +52,7 @@ Markazni tanishtirish, xaridorni do‘konga yo‘naltirish va aksiyalarni dolzar
 ## 5. Dastlabki TZ §3 bo‘yicha MVP
 | ID | Talab | Muhimlik |
 |---|---|---|
-| F1 | Bosh sahifada banner, ish vaqti, manzil, aloqa, qidiruv va aksiyalar | Must |
+| F1 | Aksiyalar, top mahsulotlar (dasturchi qo‘shimchasi), do‘kon qidiruvi, banner, ish vaqti, manzil va aloqa | Must |
 | F2 | Nomi, kategoriya, qavat va kalit so‘z bo‘yicha qidiruv, xaritaga o‘tish | Must |
 | F3 | Qavat tanlash, kattalashtirish, do‘konni rang bilan ajratish, telefonda bosish | Must |
 | F4 | Tahrirlanadigan kartochka, foto, assortiment, ish vaqti, telefon, Telegram va joylashuv | Must |
